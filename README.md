@@ -15,6 +15,3 @@ Repositório dedicado aos meus laboratórios práticos com **OpenVAS (Greenbone 
 ## 👤 Autor
 
 **Matheus Lima** 
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-blue?style=flat-square&logo=linkedin)](https://linkedin.com/in/seu-perfil)
-[![GitHub](https://img.shields.io/badge/GitHub-Portfólio-black?style=flat-square&logo=github)](https://github.com/Matheuslimabjj)
