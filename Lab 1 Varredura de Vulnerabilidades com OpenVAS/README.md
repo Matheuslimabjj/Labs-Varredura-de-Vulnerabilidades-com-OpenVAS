@@ -71,7 +71,7 @@ Senha:   admin
 
 > ⚠️ **Nota de segurança:** A interface exibiu um aviso de **"Connection unencrypted"**, indicando que a comunicação não está protegida por TLS. Em ambientes de produção, é obrigatório configurar um certificado HTTPS.
 
-📸 *Screenshot: Tela de login do OpenVAS (Community Edition)*
+![Tela de login do OpenVAS](Screenshots/01_login.png)
 
 ---
 
@@ -85,7 +85,7 @@ O dashboard **Overview** apresenta gráficos de:
 - **NVTs by Severity Class** — distribuição dos testes de vulnerabilidade disponíveis (169.731 NVTs carregados)
 - **CVEs by Creation Time** — linha do tempo de CVEs registradas
 
-📸 *Screenshot: Dashboard com feed sincronizando e gráficos de visão geral*
+![Dashboard com feed sincronizando e gráficos de visão geral](Screenshots/02_dashboard.png)
 
 ---
 
@@ -108,7 +108,7 @@ Após salvar, a lista de targets exibiu os dois alvos registrados:
 | MyTask | 10.82.73.204 |
 | SecondTarget | 10.66.146.69 |
 
-📸 *Screenshot: Tela de Targets com dois alvos cadastrados*
+![Tela de Targets com dois alvos cadastrados](Screenshots/03_targets.png)
 
 ---
 
@@ -124,11 +124,15 @@ Configurações da tarefa:
 | Target | SecondTarget |
 | Scan Config | Padrão (Full and Fast) |
 
+![Configuração da Task MyTarget](Screenshots/04_task_mytarget.png)
+
 Após salvar, a tarefa apareceu com status **New** na lista. A varredura foi iniciada pelo botão **Run**.
 
 > ⏱️ **Importante:** Scans completos levam entre 20 e 25 minutos e exigem conexão com a internet para sincronização dos feeds. No ambiente do lab, utilizamos o scan pré-gerado **MyTarget** para análise dos resultados.
 
-📸 *Screenshot: Lista de Tasks com MyTarget (Done) e SecondTask (New)*
+![Lista de Tasks com MyTarget e SecondTask](Screenshots/05_tasks_list.png)
+
+![Lista de Tasks — visão complementar](Screenshots/06_tasks_list2.png)
 
 ---
 
@@ -152,7 +156,9 @@ Acessei **Scans > Reports** e abri o relatório do scan `MyTarget`.
 | Low | 3 |
 | Log | 28 |
 
-📸 *Screenshot: Detalhe do relatório com abas (Results, Hosts, Ports, CVEs…)*
+![Lista de relatórios disponíveis](Screenshots/07_reports.png)
+
+![Detalhe do relatório com abas Results, Hosts, Ports, CVEs](Screenshots/08_report_detail.png)
 
 ---
 
@@ -179,7 +185,7 @@ Tutoriais de instalação do PHP frequentemente instruem o desenvolvedor a criar
 - CVE-2023-49282, CVE-2023-49283 — Microsoft Graph PHP SDK
 - CVE-2024-10486 — Google for WooCommerce plugin (WordPress)
 
-📸 *Screenshot: Página de detalhes do NVT com scoring CVSS e seções de Insight, Impact e Detection Method*
+![Página de detalhes do NVT com scoring CVSS](Screenshots/09_nvt_phpinfo.png)
 
 ---
 
@@ -223,4 +229,4 @@ Tutoriais de instalação do PHP frequentemente instruem o desenvolvedor a criar
 **Matheus** — Em transição para TI | AWS Re/Start | Escola da Nuvem
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-blue?style=flat-square&logo=linkedin)](https://linkedin.com/in/seu-perfil)
-[![GitHub](https://img.shields.io/badge/GitHub-Portfólio-black?style=flat-square&logo=github)](https://github.com/seu-usuario)
+[![GitHub](https://img.shields.io/badge/GitHub-Portfólio-black?style=flat-square&logo=github)](https://github.com/Matheuslimabjj)
